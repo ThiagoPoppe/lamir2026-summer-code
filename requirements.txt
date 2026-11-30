@@ -13,7 +13,7 @@
 librosa>=0.10
 numpy
 scipy
-audiomentations>=0.18.0
+audiomentations[extras]>=0.18.0
 
 # Data and plotting
 pandas
