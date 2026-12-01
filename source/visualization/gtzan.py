@@ -1,8 +1,8 @@
+import librosa
 import pandas as pd
 import ipywidgets as widgets
 import IPython.display as ipd
 
-from ..fingerprint import load_audio
 
 _SONG_DROPDOWN_PLACEHOLDER = ("Select a song...", None)
 
@@ -55,7 +55,7 @@ def song_selector(
         if filepath is not None:
             with out:
                 print(f'Loading track from {filepath}')
-                wave, sr = load_audio(filepath)
+                wave, sr = librosa.load(filepath, sr=None)
                 print(f'Loaded track with sampling rate = {sr}')
                 ipd.display(ipd.Audio(wave, rate=sr))
 
