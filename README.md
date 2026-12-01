@@ -1,13 +1,13 @@
 # LAMIR 2026 – Summer Code
 
-[![Static Badge](https://img.shields.io/badge/Data%20%F0%9F%92%BE-lightblue)](DATA_LINK) [![Static Badge](https://img.shields.io/badge/Slides%20%F0%9F%93%81-lightgreen)](SLIDES_LINK) [![Static Badge](https://img.shields.io/badge/Interactive%20Notebook%20%F0%9F%93%93-lightgray)](notebooks/interactive.ipynb) [![Static Badge](https://img.shields.io/badge/Implementation%20Notebook%20%F0%9F%93%93-lightgray)](audio_fingerprinting.ipynb) 
-
+[![Static Badge](https://img.shields.io/badge/Data%20%F0%9F%92%BE-lightblue)](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification) [![Static Badge](https://img.shields.io/badge/Slides%20%F0%9F%93%81-lightgreen)](SLIDES_LINK) [![Static Badge](https://img.shields.io/badge/Implementation%20Notebook%20%F0%9F%93%93-lightgray)](audio_fingerprinting.ipynb) 
+ [![Static Badge](https://img.shields.io/badge/Interactive%20Sandbox%20%F0%9F%93%93-lightgray)](fingerprinting_sandbox.ipynb) 
 
 ## Breaking Shazam: An Introduction to Audio Fingerprinting
 
-An interactive introduction to **Music Information Retrieval (MIR)** through audio fingerprinting. Inspired by the original Shazam algorithm proposed by [Wang (2003)](https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf), this Summer Code explores how computers identify music recordings from short audio excerpts, how audio fingerprints are constructed, and under which conditions the algorithm can fail.
+An interactive introduction to **Music Information Retrieval (MIR)** through audio fingerprinting. Inspired by the original Shazam algorithm proposed by [Wang (2003)](https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf), this Summer Code explores how computers identify music recordings from short audio excerpts, how audio fingerprints are constructed, and under which real-world conditions the algorithm starts to fail.
 
-The activities combine theoretical presentations, hands-on implementations, and interactive experiments, allowing participants to understand, reproduce, and challenge a classic music identification system.
+The activities combine theoretical presentations, guided implementations, and an open experimental sandbox, allowing participants to understand, reproduce, and stress-test a classic music identification system.
 
 <!-- ---
 
@@ -23,6 +23,43 @@ The activities combine theoretical presentations, hands-on implementations, and 
 
 --- -->
 
+## 🛠️ Environment Setup
+
+You can run the notebooks either in the cloud via **Google Colab** or locally on your machine.
+
+### Option 1: Google Colab (Recommended for quick start)
+No local installation is required. Simply open any notebook in this repository and click the **"Open in Colab"** badge at the top of the file. Make sure to uncomment and run the setup cell at the beginning of the notebook to clone the repository and install the required dependencies.
+
+### Option 2: Local Installation
+If you prefer running the material locally, we recommend creating an isolated Python virtual environment (`.venv`) and installing **JupyterLab** for the best experience with interactive audio players and widgets:
+
+1. **Clone the repository:**
+    ```bash
+    git clone https://github.com/ThiagoPoppe/lamir2026-summer-code.git
+    cd lamir2026-summer-code
+    ```
+
+2. **Create and activate a virtual environment:**
+    ```bash
+    python3 -m venv .venv
+    
+    # On Linux / macOS:
+    source .venv/bin/activate
+    
+    # On Windows (PowerShell):
+    .venv\Scripts\Activate.ps1
+    ```
+3. **Install dependencies and JupyterLab:**
+    ```bash
+    pip install --upgrade pip
+    pip install -r requirements.txt
+    pip install jupyterlab
+    ```
+4. **Launch JupyterLab:**
+    ```bash
+    jupyter lab
+    ```
+    
 ## 🗓️ Schedule
 
 ### Morning – Theory
@@ -36,9 +73,9 @@ The activities combine theoretical presentations, hands-on implementations, and 
 
 | Time | Activity |
 |:---|:---|
-| 14:00 – 15:30 | **Understanding Shazam** – A guided implementation of the audio fingerprinting algorithm using Python and Jupyter notebooks. |
+| 14:00 – 15:30 | **Understanding Shazam** – A guided implementation of the audio fingerprinting pipeline (STFT, constellation maps, combinatorial hashing, and database matching) in Python. |
 | 15:30 – 15:45 | **Coffee Break** |
-| 15:45 – 17:15 | **Breaking Shazam!** – An interactive exploration of audio fingerprinting using the GTZAN dataset, investigating algorithm parameters, identification performance, and robustness to audio transformations. |
+| 15:45 – 17:15 | **Stress-Testing Shazam (Audio Degradation Sandbox)** – An open experimental session using the GTZAN dataset and audiomentations to evaluate fingerprint survival and retrieval accuracy against real-world distortions (noise, 2G compression, pitch shifts, and time stretching). |
 
 *Schedule is tentative and subject to change.*
 
@@ -65,7 +102,7 @@ By the end of this Summer Code, participants should be able to:
 - Audio fingerprint construction
 - Hash-based music identification
 - Audio matching and temporal alignment
-- Noise, pitch shifting, and time stretching
+- Audio data augmentation (audiomentations), noise, pitch shifting, and time stretching
 
 ---
 
