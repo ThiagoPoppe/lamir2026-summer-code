@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="An interactive introduction to music information retrieval and audio fingerprinting at LAMIR 2026 Summer Code."
+    >
+    <title>Breaking Shazam | LAMIR 2026 Summer Code</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;600;700&family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="LAMIR 2026 Summer Code home">
+        <img src="assets/logo_main.png" alt="LAMIR">
+        <span>LAMIR <span class="brand-year">2026</span><small>SUMMER CODE</small></span>
+      </a>
+      <span class="header-note">Music · AI · Technology</span>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">LAMIR 2026 · SUMMER CODE</p>
+        <h1 id="page-title">Breaking<br>Shazam</h1>
+        <p class="hero-subtitle">An introduction to audio fingerprinting</p>
+        <p class="hero-copy">
+          Explore how computers identify music from short audio excerpts, build
+          audio fingerprints, and discover where a classic music identification
+          system starts to fail.
+        </p>
+        <div class="hero-links">
+          <a class="button button-primary" href="https://github.com/ThiagoPoppe/lamir2026-summer-code" target="_blank" rel="noopener noreferrer">
+            Explore the repository <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-secondary" href="https://lamir-workshop.github.io/" target="_blank" rel="noopener noreferrer">
+            Visit the LAMIR website <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="hero-meta" aria-label="Workshop details">
+          <span>Belo Horizonte, Brazil</span>
+          <span>Music Information Retrieval</span>
+          <span>Hands-on learning</span>
+        </div>
+      </section>
+
+      <section class="content-section schedule-section" aria-labelledby="schedule-title">
+        <div class="section-heading">
+          <p class="eyebrow">THE DAY AT A GLANCE</p>
+          <h2 id="schedule-title">Schedule</h2>
+        </div>
+        <div class="schedule">
+          <div class="schedule-period">
+            <h3>Morning <span>Theory</span></h3>
+            <article class="schedule-item">
+              <time>09:00 <span>–</span> 10:30</time>
+              <div>
+                <h4>Introduction to Music Information Retrieval</h4>
+                <p>An overview of MIR, its applications, and classical tasks.</p>
+              </div>
+            </article>
+            <article class="schedule-item">
+              <time>10:30 <span>–</span> 12:00</time>
+              <div>
+                <h4>Audio Fingerprinting and Shazam</h4>
+                <p>Music identification and the original Shazam algorithm (Wang, 2003).</p>
+              </div>
+            </article>
+          </div>
+          <div class="schedule-period">
+            <h3>Afternoon <span>Hands-on</span></h3>
+            <article class="schedule-item">
+              <time>14:00 <span>–</span> 15:30</time>
+              <div>
+                <h4>Understanding Shazam</h4>
+                <p>Build the fingerprinting pipeline: STFT, constellation maps, hashing, and database matching.</p>
+              </div>
+            </article>
+            <article class="schedule-item schedule-break">
+              <time>15:30 <span>–</span> 15:45</time>
+              <div><h4>Coffee break</h4></div>
+            </article>
+            <article class="schedule-item">
+              <time>15:45 <span>–</span> 17:15</time>
+              <div>
+                <h4>Stress-testing Shazam · Audio degradation sandbox</h4>
+                <p>Use the GTZAN dataset to evaluate fingerprint survival and retrieval accuracy against real-world distortions: noise, 2G compression, pitch shifts, and time stretching.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <p class="schedule-note">Schedule is tentative and subject to change.</p>
+      </section>
+
+      <section class="content-section learning-section" aria-labelledby="objectives-title">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT YOU’LL TAKE AWAY</p>
+          <h2 id="objectives-title">Learning objectives</h2>
+        </div>
+        <ul class="objective-list">
+          <li>Understand the fundamentals of Music Information Retrieval and audio-based music identification.</li>
+          <li>Explain the main concepts behind audio fingerprinting.</li>
+          <li>Understand how Shazam constructs and matches audio fingerprints.</li>
+          <li>Implement a simplified audio fingerprinting system using Python.</li>
+          <li>Investigate robustness and limitations under different audio transformations.</li>
+        </ul>
+      </section>
+
+      <section class="content-section topics-section" aria-labelledby="topics-title">
+        <div class="section-heading">
+          <p class="eyebrow">THE BUILDING BLOCKS</p>
+          <h2 id="topics-title">Topics covered</h2>
+        </div>
+        <ul class="topic-list">
+          <li>Music Information Retrieval</li>
+          <li>Audio representations &amp; spectrograms</li>
+          <li>Spectral peak detection</li>
+          <li>Constellation maps</li>
+          <li>Audio fingerprint construction</li>
+          <li>Hash-based music identification</li>
+          <li>Audio matching &amp; temporal alignment</li>
+          <li>Audio data augmentation (audiomentations)</li>
+          <li>Noise, pitch shifting &amp; time stretching</li>
+        </ul>
+      </section>
+
+      <section class="content-section references-section" aria-labelledby="references-title">
+        <div class="section-heading">
+          <p class="eyebrow">FURTHER READING</p>
+          <h2 id="references-title">Reference</h2>
+        </div>
+        <p class="reference">
+          Wang, A. (2003). <em>An Industrial-Strength Audio Search Algorithm.</em>
+          Proceedings of the 4th International Conference on Music Information Retrieval (ISMIR), 2003.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="footer-mark" href="https://lamir-workshop.github.io/" aria-label="LAMIR event website">
+          <img src="assets/logo_main.png" alt="">
+        </a>
+        <div class="footer-event">
+          <p class="footer-title">2nd Latin American Music Information Retrieval Workshop</p>
+          <p>December 14 – 17, 2026</p>
+          <p>Belo Horizonte, Brazil</p>
+          <a href="mailto:lamir.workshop@gmail.com">lamir.workshop@gmail.com</a>
+        </div>
+        <div class="footer-follow">
+          <p class="footer-title">Follow LAMIR</p>
+          <nav aria-label="LAMIR social media">
+            <a href="https://www.instagram.com/lamir_workshop/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://bsky.app/profile/lamir.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a>
+            <a href="https://x.com/lamir_workshop" target="_blank" rel="noopener noreferrer">X</a>
+            <a href="https://www.linkedin.com/company/lamir-workshop" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </nav>
+        </div>
+      </div>
+      <p class="footer-note">Organized as part of LAMIR 2026 · Summer Code</p>
+    </footer>
+  </body>
+</html>
