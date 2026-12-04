@@ -42,20 +42,29 @@ If you prefer running the material locally, we recommend creating an isolated Py
 2. **Create and activate a virtual environment:**
     ```bash
     python3 -m venv .venv
-    
-    # On Linux / macOS:
     source .venv/bin/activate
-    
-    # On Windows (PowerShell):
-    .venv\Scripts\Activate.ps1
     ```
-3. **Install dependencies and JupyterLab:**
+
+3. **Install FFmpeg (Required for audio processing):**
+    ```bash
+    # On Ubuntu / Debian:
+    sudo apt update && sudo apt install ffmpeg
+
+    # On Fedora:
+    sudo dnf install ffmpeg
+
+    # On Arch Linux:
+    sudo pacman -S ffmpeg
+    ```
+
+4. **Install dependencies and JupyterLab:**
     ```bash
     pip install --upgrade pip
     pip install -r requirements.txt
     pip install jupyterlab
     ```
-4. **Launch JupyterLab:**
+
+5. **Launch JupyterLab:**
     ```bash
     jupyter lab
     ```
