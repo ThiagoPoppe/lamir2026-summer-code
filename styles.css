@@ -292,6 +292,7 @@ a {
 }
 
 .learning-section {
+  width: 100%;
   max-width: none;
   padding-right: max(24px, calc((100% - 960px) / 2));
   padding-left: max(24px, calc((100% - 960px) / 2));
